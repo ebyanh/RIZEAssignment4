@@ -53,6 +53,8 @@ docker run -d -p 3000:3000 my-node-app
 ## Reflection Question
 **Answer the following question in the space below**: How does containerization with Docker differ from using virtual machines, and why might a development team choose Docker containers over VMs for deploying applications like the one you just containerized?
 
+-Docker containers are different compared to virtual machines because containers share the host operating system's kernel, while virtual machines run their own separate operating systems through a hypervisor. This makes Docker containers more lightweight, faster to start, and less resource-intensive compared to VMs. A development team might choose Docker because it allows applications to run consistently across different environments without worrying about differences between developers' computers or servers. For an application like this assignment, Docker makes it easier to package the frontend, backend, and their dependencies so they can be deployed and managed separately. In conclusion, Docker provides a more efficient and portable way to develop, test, and deploy applications compared to using virtual machines.
+
 
 
 ## Application Requirements for Docker
